@@ -1,22 +1,11 @@
 class Solution:
     def nthUglyNumber(self, n: int, a: int, b: int, c: int) -> int:
-        def fit(cand):
-            count = (cand // a) + (cand // b) + (cand // c) \
-                    - (cand // ab) - (cand // ac) - (cand // bc) \
-                    + (cand // abc)
-            return count >= n
+        ab, bc, ac, abc = lcm(a, b), lcm(b, c), lcm(a, c), lcm(lcm(a, b), c)
 
-        ab = a * b // math.gcd(a, b)
-        ac = a * c // math.gcd(a, c)
-        bc = b * c // math.gcd(b, c)
-        abc = a * bc // math.gcd(a,bc)
-        left, right = 1, n * min(a, b, c)
-        while left < right:
-            mid = left + (right - left) // 2
-            if fit(mid):
-                right = mid
-            else:
-                left = mid + 1
+        def freq(x):
+            return x // a + x // b + x // c - x // ab - x // bc - x // ac + x // abc
 
-        return left
-        
+        lo = max((n - 3) * abc // freq(abc), 0) + 1
+        hi = min(n * min(a, b, c), 2 * 10**9) + 1
+
+        return bisect_left(range(lo, hi), n, key=freq) + lo
