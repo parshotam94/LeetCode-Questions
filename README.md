@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2105-watering-plants-ii](https://github.com/parshotam94/LeetCode-Questions/tree/master/2105-watering-plants-ii) |
 | [2140-solving-questions-with-brainpower](https://github.com/parshotam94/LeetCode-Questions/tree/master/2140-solving-questions-with-brainpower) |
 | [2200-find-all-k-distant-indices-in-an-array](https://github.com/parshotam94/LeetCode-Questions/tree/master/2200-find-all-k-distant-indices-in-an-array) |
+| [2256-minimum-average-difference](https://github.com/parshotam94/LeetCode-Questions/tree/master/2256-minimum-average-difference) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/parshotam94/LeetCode-Questions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2281-sum-of-total-strength-of-wizards](https://github.com/parshotam94/LeetCode-Questions/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [2295-replace-elements-in-an-array](https://github.com/parshotam94/LeetCode-Questions/tree/master/2295-replace-elements-in-an-array) |
@@ -1108,6 +1109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/parshotam94/LeetCode-Questions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/parshotam94/LeetCode-Questions/tree/master/1480-running-sum-of-1d-array) |
 | [1590-make-sum-divisible-by-p](https://github.com/parshotam94/LeetCode-Questions/tree/master/1590-make-sum-divisible-by-p) |
+| [2256-minimum-average-difference](https://github.com/parshotam94/LeetCode-Questions/tree/master/2256-minimum-average-difference) |
 | [2281-sum-of-total-strength-of-wizards](https://github.com/parshotam94/LeetCode-Questions/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [3903-smallest-stable-index-i](https://github.com/parshotam94/LeetCode-Questions/tree/master/3903-smallest-stable-index-i) |
 ## Bucket Sort
